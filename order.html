@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Order</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🍴 Foodie</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="cart.html">Cart 🛒</a>
+    </nav>
+</header>
+
+<div class="order-container">
+
+    <h2>Place Your Order</h2>
+
+    <form>
+
+        <h3>Delivery Details</h3>
+
+        <input type="text" placeholder="Full Name" required>
+
+        <input type="tel" placeholder="Phone Number" required>
+
+        <textarea placeholder="Delivery Address" required></textarea>
+
+        <h3>Payment Method</h3>
+
+        <label>
+            <input type="radio" name="payment" value="cod" required>
+            Cash on Delivery
+        </label>
+
+        <br><br>
+
+        <label>
+            <input type="radio" name="payment" value="online">
+            Online Payment
+        </label>
+
+        <h3>Order Summary</h3>
+
+        <div class="order-summary">
+            <p>Chicken Biryani × 1 <span>₹180</span></p>
+            <p>Pizza × 1 <span>₹250</span></p>
+
+            <hr>
+
+            <p><strong>Total: ₹430</strong></p>
+        </div>
+
+        <button type="submit">Place Order</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
